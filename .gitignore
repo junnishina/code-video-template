@@ -1,0 +1,40 @@
+# OS / エディタ
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# 秘密情報
+.env
+.env.*
+!.env.example
+
+# Claude Code の個人設定
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Node.js
+node_modules/
+dist/
+.vite/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 動画の生成物（コードから再生成できるもの）
+out/
+output/
+renders/
+frames/
+*.mp4
+*.mov
+*.webm
+*.wav
+
+# 一時ファイル・キャッシュ
+tmp/
+.cache/
